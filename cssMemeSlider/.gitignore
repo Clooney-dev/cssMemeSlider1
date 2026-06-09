@@ -1,0 +1,26 @@
+# WebStorm / IDE specific
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# Node.js dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+# (если используете yarn, добавьте yarn.lock)
+
+# Build outputs
+dist/
+build/
+out/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
