@@ -1,0 +1,83 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    min-height: 600px;
+}
+
+body {
+    background-color: #222224;
+    background-image: linear-gradient(#17191f, #252a35);
+    font-family: Overpass, sans-serif;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.carousel {
+    display: flex;
+    justify-content: flex-start;
+    position: relative;
+    width: 100%;
+    min-height: 520px;
+    overflow: hidden;
+}
+
+.carousel > div {
+    min-width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel > div img {
+    max-width: 100%;
+    max-height: 520px;
+    object-fit: contain;
+    border: 10px solid black;
+}
+
+.carousel > input {
+    position: absolute;
+    opacity: 0;
+}
+
+.pagination {
+    width: 60%;
+    margin: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 6px;
+}
+
+.pagination label {
+    width: 10px;
+    height: 10px;
+    background-color: white;
+    border-radius: 15px;
+    cursor: pointer;
+    position: relative;
+    z-index: 999;
+}
+
+.container:has(#slide-1:checked) .pagination label[for="slide-1"],
+.container:has(#slide-2:checked) .pagination label[for="slide-2"],
+.container:has(#slide-3:checked) .pagination label[for="slide-3"],
+.container:has(#slide-4:checked) .pagination label[for="slide-4"] {
+    background-color: lightblue;
+}
